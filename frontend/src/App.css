@@ -1,0 +1,170 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  color: #212529;
+  background: #f8f9fa;
+}
+
+.file-upload-section, .mcq-section, .coding-section, .behavioral-section, .score-dashboard, .email-report-section {
+  margin: 30px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.file-inputs {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.file-input-group {
+  flex: 1;
+}
+
+.file-input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.upload-btn, .run-btn, .analyze-btn, .generate-btn, .evaluate-btn, .send-btn {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 10px 5px;
+}
+
+.upload-btn:disabled, .run-btn:disabled, .analyze-btn:disabled, .generate-btn:disabled, .evaluate-btn:disabled, .send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mcq-options {
+  display: flex;
+  gap: 15px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.mcq-option {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.code-editor {
+  margin: 20px 0;
+}
+
+.editor-controls {
+  margin-bottom: 10px;
+}
+
+.test-results {
+  margin-top: 20px;
+}
+
+.test-result.passed {
+  color: green;
+}
+
+.test-result.failed {
+  color: red;
+}
+
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.score-item {
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.score-item.total {
+  background: #f8f9fa;
+  font-weight: bold;
+}
+
+.score-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.answer-textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.email-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.email-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.success-message {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.info-message {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 18px;
+}
+
+.metric {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.metric-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.suggestions {
+  margin-top: 20px;
+}
+
+.suggestions-content {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 5px;
+  white-space: pre-wrap;
+}
